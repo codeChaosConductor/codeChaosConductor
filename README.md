@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on anything except it's frontend
 - 📫 Reach me under: codechaosconductor@gmail.com
 - 😄 Pronouns: he/him
-- ⚡ Fun fact: I'm a quite busy student at a german secondary school just writing some code for fun
+- ⚡ Fun fact: I'm doing this shit seriously now (student at TU Dresden)
 
 <!---
 codeChaosConductor/codeChaosConductor is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
