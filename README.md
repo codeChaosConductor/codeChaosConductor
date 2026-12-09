@@ -1,4 +1,5 @@
-# std::cout<<"Hello World!";
+# claude -p "say hello world in the best programming language there is"
+# print("hello world")
 - 👋 I’m @codeChaosConductor
 - 👀 I’m interested in programming, filmmaking and 3d-graphics
 - 💞️ I’m looking to collaborate on anything except it's frontend
