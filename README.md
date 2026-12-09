@@ -1,4 +1,4 @@
-# claude -p "say hello world in the best programming language there is"
+### claude -p "say hello world in the best programming language there is"
 # print("hello world")
 - 👋 I’m @codeChaosConductor
 - 👀 I’m interested in programming, filmmaking and 3d-graphics
